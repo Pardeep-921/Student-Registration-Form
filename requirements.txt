@@ -1,0 +1,5 @@
+tkcalendar
+Pillow
+openpyxl
+xlrd
+pyinstaller
